@@ -1,4 +1,8 @@
+<<<<<<< HEAD
 # InfraAsCode Pyxis Exercise
+=======
+# Infrasture as a Code: Pyxis exercise
+>>>>>>> 12fe5cc306d6ae828b9646beb010ec8cd0f691e9
 
 This project creates the following infrastructure using automation technologies.
 
