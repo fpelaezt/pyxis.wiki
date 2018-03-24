@@ -1,4 +1,4 @@
-# DEVOPS Pyxis exercise
+# Infrasture as a Code: Pyxis exercise
 
 This project creates the following infrastructure using different automation technologies.
 
