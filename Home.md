@@ -1,8 +1,4 @@
-<<<<<<< HEAD
 # InfraAsCode Pyxis Exercise
-=======
-# Infrasture as a Code: Pyxis exercise
->>>>>>> 12fe5cc306d6ae828b9646beb010ec8cd0f691e9
 
 This project creates the following infrastructure using automation technologies.
 
@@ -39,6 +35,15 @@ This was achived by creating another CF Template [SeverStackPyxis](https://githu
 * Connect to Region: us-west-2
 * Initiate Networking Stack with name "SeverStackPyxis"
 * Initiate Server Stack using the previous template "SeverStackPyxis"
+
+## Evidences
+
+Stacks created successfully
+![](https://github.com/fpelaezt/pyxis/blob/master/Pictures/CFStacks.png)
+VPC
+![](https://github.com/fpelaezt/pyxis/blob/master/Pictures/VPC.png)
+Connect to BastionPublic
+![](https://github.com/fpelaezt/pyxis/blob/master/Pictures/BastionPublic.png)
 
 
 ## To-Do
