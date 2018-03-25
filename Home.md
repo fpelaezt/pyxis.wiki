@@ -37,15 +37,15 @@ This was achived by creating another CF Template [SeverStackPyxis](https://githu
 ## Replication steps
 Follow these steps to recreate the infrastructure in AWS
 
-#####Pre-requisistes
+####Pre-requisistes
 * Create a KeyPair called DevOps01
 * Configure AWS SDK using Python
 
-#####Steps
-* Clone GitHub proyect
+####Steps
+* Clone GitHub proyect in your local computer
 https://github.com/fpelaezt/pyxis.git
 
-* Make sure you can connecto to AWS via your Access Keys
+* Make sure you can connec to to AWS via your Access Keys
 
 Table
 
@@ -63,8 +63,15 @@ Table
     ||  UserName         |  fpelaezt01                                 ||
     |+-------------------+---------------------------------------------+|
 
-    
-* Run the following Python Script
+* Change to Python directory on your local computer
+```
+cd pyxis/Python
+$ ls -l
+total 4
+-rw-r--r-- 1 Usuario 197121 1025 mar. 25 13:16 PyxisAutomation.py
+```
+
+* Run the following Python Script [File](https://github.com/fpelaezt/pyxis/blob/master/Python/PyxisAutomation.py)
 
 ```
 $ cat PyxisAutomation.py
@@ -111,18 +118,23 @@ if __name__ == "__main__":
 
 ## Evidences
 Stacks created successfully
+
 ![](https://github.com/fpelaezt/pyxis/blob/master/Pictures/CFStacks.png)
 
 VPC created successfully
+
 ![](https://github.com/fpelaezt/pyxis/blob/master/Pictures/VPC.png)
 
 Connect to BastionPublic
+
 ![](https://github.com/fpelaezt/pyxis/blob/master/Pictures/Bastion1.png)
 
 EC2Instances
+
 ![](https://github.com/fpelaezt/pyxis/blob/master/Pictures/EC2Instances.png)
 
 ELB
+
 ![](https://github.com/fpelaezt/pyxis/blob/master/Pictures/ELB.png)
 
 
