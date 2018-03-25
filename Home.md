@@ -39,7 +39,7 @@ Follow these steps to recreate the infrastructure in AWS
 
 ####Pre-requisistes
 * Create a KeyPair called DevOps01
-* Configure AWS SDK using Python
+* Configure AWS SDK using Python in Region "us-west-2"
 
 ####Steps
 * Clone GitHub proyect in your local computer
