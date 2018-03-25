@@ -11,7 +11,6 @@ The networking layer includes the following components:
 * Availability Zones
 * IGW
 * NAT Gateway
-* Elastic Load Balancer
 
 This was achived by creating a CloudFormation template. The template file can be located in the following link: [NetworkStackPyxis](https://github.com/fpelaezt/pyxis/blob/master/CFTemplates/NetworkingLayer-Pyxis.yml)
 
@@ -26,22 +25,32 @@ The template export some properties that can be used by others CFTemplates, for 
 
 The servers layer includes the following components:
 
-* Bastion Server in one of the public subnets
+* Two Bastion Servers in two different AZ
+* Web Instances
+* ELB
 
 This was achived by creating another CF Template [SeverStackPyxis](https://github.com/fpelaezt/pyxis/blob/master/CFTemplates/ServersLayer-Pyxis.yml)
 
 
-## Reproduction steps
+## Replication steps
+Follow the following steps to recreate the infrastructure in AWS
+
+#####Pre-requisistes
+* Create a KeyPair called DevOps01
+
+#####Steps
+
 * Connect to Region: us-west-2
 * Initiate Networking Stack with name "SeverStackPyxis"
 * Initiate Server Stack using the previous template "SeverStackPyxis"
 
 ## Evidences
-
 Stacks created successfully
 ![](https://github.com/fpelaezt/pyxis/blob/master/Pictures/CFStacks.png)
-VPC
+
+VPC created successfully
 ![](https://github.com/fpelaezt/pyxis/blob/master/Pictures/VPC.png)
+
 Connect to BastionPublic
 ![](https://github.com/fpelaezt/pyxis/blob/master/Pictures/BastionPublic.png)
 
